@@ -1,4 +1,4 @@
-## ssssssup,,
+## ssssssup!!,,
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/flower-dark.svg">
@@ -8,10 +8,11 @@
 
 **Software developer** · full-stack web · applied AI · systems programming
 
-Im cupid full stackdev , gud at Front end , pipelines ,DB , like taking an idea from an empty folder to something people can open and use, and understanding every layer on the way. So far that has meant an astronomy pipeline, a student platform, a trading dashboard with a local LLM, and a browser game.
+Full stackdev , gud at Front end , pipelines ,DB , like taking an idea from an empty folder to something people can open and use, would love to work on open source contributions ,.
 
+- **Domains** - Cryptography , OS , DB, network security(pipelines), UI/UX, AI 
 - **Exploring:** local LLMs, api, computer architecture
-
+-**Wt am i intrested??** figuring out!!
 <br clear="right">
 
 ### Tech stack
