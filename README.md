@@ -10,7 +10,7 @@
 
 Full stackdev , gud at Front end , pipelines ,DB , like taking an idea from an empty folder to something people can open and use, would love to work on open source contributions ,.
 
-- **Domains** - Cryptography , OS , DB, network security(pipelines), UI/UX, AI 
+- **Domains** - Cryptography , OS , DB,linux, network security(pipelines), UI/UX, AI 
 - **Exploring:** local LLMs, api, computer architecture
 - **Wt am i intrested??** figuring out!!
 <br clear="right">
